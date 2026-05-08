@@ -1,0 +1,26 @@
+# Build output
+build/
+
+# Compiled objects
+*.o
+*.obj
+*.exe
+*.dll
+*.a
+*.lib
+
+# IDE and editor files
+.vscode/
+.vs/
+*.swp
+*.swo
+*~
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# Test artifacts
+*.bin
+*.pack
+*.idx
